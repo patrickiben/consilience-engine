@@ -5,9 +5,9 @@
 
 In a six-item example, change only the comparisons outside the group. Why can the tighter group be harder to recognize?
 
-**[YouTube tutorial](https://youtu.be/eiee1jDprRg)** · **[Educational companion (PDF)](https://github.com/patrickiben/consilience-engine/blob/main/education/COMPANION.pdf)** · [Interactive demo](https://patrickiben.github.io/patrickiben/studies/lenses/) · [Chapters and transcript](https://patrickiben.github.io/patrickiben/studies/lenses/transcript.html)
+**[YouTube tutorial](https://youtu.be/RjR7vs8NzeQ)** · **[Educational companion (PDF)](https://github.com/patrickiben/consilience-engine/blob/main/education/COMPANION.pdf)** · [Interactive demo](https://patrickiben.github.io/patrickiben/studies/lenses/) · [Chapters and transcript](https://patrickiben.github.io/patrickiben/studies/lenses/transcript.html)
 
-<a href="https://youtu.be/eiee1jDprRg"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/f41bb95ceaf617689c6065fbbe698aeb86ec2109/docs/studies/lenses/cover.png" width="448" alt="Watch Which Measurement Recognizes a Gene Set?"></a>
+<a href="https://youtu.be/RjR7vs8NzeQ"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/main/docs/studies/lenses/cover.png" width="448" alt="Watch What Holds a Gene Set Together? Four Views of 410 Genes"></a>
 
 A keyless, **domain-agnostic** multi-lens consilience engine for any gene set. Give it a set of named
 components (gene groups); it pulls several public data modalities: **structure** (InterPro domains),
