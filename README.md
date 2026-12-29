@@ -3,17 +3,15 @@
 [![reproduce](https://github.com/patrickiben/consilience-engine/actions/workflows/repro.yml/badge.svg)](https://github.com/patrickiben/consilience-engine/actions/workflows/repro.yml)
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/patrickiben/consilience-engine/main)
 
-In a six-item example, change only the comparisons outside the group. Why can the tighter group be harder to recognize?
+**What makes a group of genes stand out from its neighbors?** Expression patterns distinguish groups associated with cell types such as microglia. Protein structure highlights molecular families such as connexins. The study compares four kinds of evidence across **49 nervous-system groups and 18 immune-system groups**.
+
+Try the six-item example. Change only the comparisons outside a group and see why the tighter group can be harder to recognize.
 
 **[YouTube tutorial](https://youtu.be/RjR7vs8NzeQ)** · **[Educational companion (PDF)](https://github.com/patrickiben/consilience-engine/blob/main/education/COMPANION.pdf)** · [Interactive demo](https://patrickiben.github.io/patrickiben/studies/lenses/) · [Chapters and transcript](https://patrickiben.github.io/patrickiben/studies/lenses/transcript.html)
 
 <a href="https://youtu.be/RjR7vs8NzeQ"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/main/docs/studies/lenses/cover.png" width="448" alt="Watch What Holds a Gene Set Together? Four Views of 410 Genes"></a>
 
-A keyless, **domain-agnostic** multi-lens consilience engine for any gene set. Give it a set of named
-components (gene groups); it pulls several public data modalities: **structure** (InterPro domains),
-**expression** (Human Protein Atlas cell-type RNA), **interaction** (STRING), and **process** (GO-BP). It builds
-a gene–gene similarity graph per modality, and quantifies *which data modality is required to recognise each
-component*.
+The software compares human genes by protein structure, cell-type expression, interactions and biological processes. It builds a separate similarity graph for each source and measures how clearly each group stands out in each graph. The sources are InterPro, the Human Protein Atlas, STRING and Gene Ontology. You can explore the included examples offline.
 
 ## Corresponding manuscript
 
@@ -39,9 +37,7 @@ Across the nervous and immune systems, biological entity-classes have **distinct
 | **molecular family** | structure | iGluR, TLRs, MHC, connexins |
 | **functional / disease module** | interaction | inflammasome, synaptic-vesicle release |
 
-…and **structure and expression tend to be mutually exclusive** (a weak negative tendency, r ≈ −0.29, explaining <10% of variance, not statistical orthogonality; a component is usually a *kind of molecule* or a *kind of cell*,
-rarely both): r = −0.29 (nervous system), r = −0.27 (immune system). Interaction is a near-universal
-detector. No single lens sees everything, which is why integrating them (consilience) is necessary.
+Structure and expression scores showed a **weak negative correlation** (r = −0.29 for the nervous system and −0.27 for the immune system). It explained less than 10% of the variation in each case. Interaction scores recognized a wide range of groups. Comparing the four graphs shows what each misses.
 
 ## Install
 
